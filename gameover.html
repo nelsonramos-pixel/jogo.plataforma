@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game Over</title>
+    <style>body{color:#fff;background-color:#314d79;flex-direction:column;justify-content:center;align-items:center;height:100vh;margin:0;font-family:sans-serif;display:flex}h1{color:#ff4c4c;text-shadow:2px 2px 5px #00000080;margin-bottom:10px;font-size:5rem}h2{margin-bottom:40px;font-size:2.5rem}button{cursor:pointer;color:#333;background-color:#f0ad4e;border:none;border-radius:10px;padding:15px 30px;font-size:1.5rem;font-weight:700;transition:transform .2s;box-shadow:0 4px 6px #0000004d}button:hover{background-color:#ffc107;transform:scale(1.1)}</style>
+</head>
+<body>
+    <h1>GAME OVER</h1>
+    
+    <h2 id="finalScore">Score Final: 0</h2>
+
+    <!-- Botão que redireciona o jogador de volta para o nível 1 -->
+    <button onclick="window.location.href='nivel1.html'">Tentar Novamente</button>
+    
+    <br><br>
+    
+    <!-- Botão opcional para voltar ao Menu -->
+    <button onclick="window.location.href='index.html'" style="background-color: #ccc; font-size: 1rem; padding: 10px 20px;">Voltar ao Menu Principal</button>
+
+    <script>
+        // Assumindo que a chave usada é 'score'. Se o seu ScoreManager usar outro nome (ex: 'pontuacao'), basta alterar aqui!
+        const pontuacaoFinal = localStorage.getItem('score') || 0;
+        document.getElementById('finalScore').innerText = 'Score Final: ' + pontuacaoFinal;
+    </script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+import{t as e}from"./SceneManager-CYqnAXtB.js";/* empty css             */document.getElementById(`btn-voltar`).addEventListener(`click`,()=>{e.loadScene(`index`)});
